@@ -1,2 +1,4 @@
 # darglint-nix
-Nix build for the terrencepreilly/darglint package
+
+Nix flake for the [terrencepreilly/darglint](https://github.com/terrencepreilly/darglint)
+Python package.

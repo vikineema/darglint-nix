@@ -1,0 +1,7 @@
+# VSCode
+.vscode-extensions/**
+.vscode/**
+**/vscode.log
+**/snowflake.log
+# Direnv
+.direnv/**
